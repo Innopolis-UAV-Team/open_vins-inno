@@ -17,6 +17,8 @@ add_definitions(-DROS_AVAILABLE=2)
 include_directories(
         src
         ${EIGEN3_INCLUDE_DIR}
+        ${EIGEN3_INCLUDE_DIRS}
+        /usr/include/eigen3
         ${Boost_INCLUDE_DIRS}
         ${CERES_INCLUDE_DIRS}
 )
